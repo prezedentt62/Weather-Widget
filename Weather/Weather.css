@@ -9,9 +9,53 @@ body{
     align-items: center;
     height: 100vh;
     text-align: center;
+    background:url(/Weather/Gif1) ;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 #Widzet{
-    border: 2px solid red;
+    
     border-radius: 10px;
+    border: 1px dashed red;
+    background-color: transparent;
+
+    label{
+        font-size: 40px;
+        color: rgb(171, 168, 168); 
+    }
+    input{
+        font-size: 25px;
+        border: 3px rgb(83, 78, 78) solid;
+        border-radius: 10px;
+        margin-top: 10px;
+        background: transparent;
+    }
+    input::placeholder{
+        color: rgb(123, 128, 123);
+        opacity: 1;
+    }
+    button{
+        font-size: 23px;
+        padding:0px 10px 0px 10px;
+        margin-top: 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        background: #f4ff29;
+        background: linear-gradient(90deg, rgba(244, 255, 41, 1) 8%, rgba(146, 212, 247, 1) 45%, rgba(255, 255, 255, 1) 100%);
+    }
+    button:hover{
+        background: #f4ff29;
+background: radial-gradient(circle, rgba(244, 255, 41, 1) 8%, rgba(146, 212, 247, 1) 45%, rgba(255, 255, 255, 1) 100%);
+    }
+    #TextInfo{
+        color: rgb(171, 168, 168);   
+        font-size: 30px;
+    
 }
+}
+
+
+
+
+/* Сделать красиввый фон и все остально */

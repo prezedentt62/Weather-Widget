@@ -1,4 +1,5 @@
 async function Weather() {
+    const  Widzet = document.getElementById("widzet")
     const city = document.getElementById("CityName").value;
     const API_KEY =  "55c0daa1bb3bb355840f6ca90965dc6d";
     const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric&lang=en`;
@@ -20,20 +21,34 @@ async function Weather() {
 
         if(InfoIcon.includes("rain")){
             icon = '🌧️'
-            document.body.style.background = "yellow";
+            document.body.style.background = "url('/Weather/Rain.gif')"
+            document.body.style.backgroundRepeat = "no-repaeat"
+            document.body.style.backgroundSize = "cover"
+            document.body.style.backgroundPosition = "center"
         }else if(InfoIcon.includes("clear")){
             icon = "☀️"
-            document.body.style.background = "yellow";
-        }else if(InfoIcon.includes("snow")){
+            document.body.style.background = "url('/Weather/Sun.gif')"
+            document.body.style.backgroundRepeat = "no-repaeat"
+            document.body.style.backgroundSize = "cover"
+            document.body.style.backgroundPosition = "center"
+                }else if(InfoIcon.includes("snow")){
             icon = "❄️"
-            document.body.style.background = "yellow";
+            document.body.style.background = "url('/Weather/Snow.gif')"
+            document.body.style.backgroundRepeat = "no-repaeat"
+            document.body.style.backgroundSize = "cover"
+            document.body.style.backgroundPosition = "center"
+            document.getElementById("TextInfo").style.color = "#000000ff";
         }else{
             icon = "☁️"
-            document.body.style.background = "#81C9E6";
+            document.body.style.background = "url('/Weather/Cloud.webp')"
+            document.body.style.backgroundRepeat = "no-repaeat"
+            document.body.style.backgroundSize = "cover"
+            document.body.style.backgroundPosition = "center"
         }
 
-        document.getElementById("Info").innerHTML = `Information in your city: It's ${InfoIcon} ${icon} in ${data.name}`
+        document.getElementById("Info").innerHTML = `Information in your city: <br> It's ${InfoIcon} ${icon} in ${data.name}`
 
+        document.getElementById("CityName").value = "";
     }
 }
 
